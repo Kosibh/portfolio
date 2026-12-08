@@ -2,121 +2,161 @@
   "profile": {
     "name": "Siva Bhargav Korrapati",
     "shortName": "Siva Bhargav",
-    "tagline": "I build backend systems and study what makes AI systems reliable in production.",
-    "role": "Software Engineer, AI/LLM-Integrated Systems",
-    "specialization": "Backend Architecture · RAG & LLM Integration · Cloud Infrastructure",
-    "location": "USA",
-    "yearsOfExperience": "4+",
-    "bio": "Software Engineer with 4+ years building scalable backend systems across banking, fintech, and healthcare, specializing in Python, FastAPI, and event-driven distributed architectures. I bring applied AI experience through RAG and LLM-powered workflows in production healthcare systems, plus graduate research into LLM reliability, prompting, retrieval, and lightweight model adaptation. I care about building production-grade systems that hold up — backend engineering paired with AI that actually works.",
+    "tagline": "Building intelligent applications. Engineering for reliability.",
+    "role": "Full-Stack & Applied AI Engineer",
+    "specialization": "Software Engineering · Generative AI · Distributed Systems",
+    "location": "United States",
+    "yearsOfExperience": "6+",
+    "bio": "I'm an AWS-certified Software Engineer working at the intersection of full-stack development and applied AI. My experience spans banking, healthcare, and payment technology, where I've worked on everything from distributed backend services to intelligent knowledge systems. What interests me most is making AI useful beyond the prototype — building applications that retrieve the right information, execute reliably, and remain maintainable in production. I believe good AI engineering starts with good software engineering.",
     "avatarSvg": "/avatar.png",
     "social": {
       "github": "https://github.com/Kosibh",
       "instagram": "",
-      "linkedin": "https://www.linkedin.com/in/sivabhargavkorrapati",
-      "email": "ksivabhargav20@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/siva-b-814b903a1/",
+      "email": "ftsivab@gmail.com",
       "phone": "+1 (361) 271-2841",
-      "website": ""
+      "website": "https://portfolio-kosi5.vercel.app/"
     }
   },
   "skills": {
     "categories": [
       {
         "name": "Languages",
-        "items": ["Python", "JavaScript (ES6+)", "TypeScript", "SQL"]
+        "items": [
+          "Python",
+          "TypeScript",
+          "JavaScript",
+          "SQL"
+        ]
       },
       {
-        "name": "Backend",
-        "items": ["FastAPI", "Node.js", "Express.js", "REST APIs", "GraphQL", "gRPC", "Microservices", "Event-Driven Architecture", "Async Processing"]
+        "name": "Software Engineering",
+        "items": [
+          "FastAPI",
+          "Django",
+          "React",
+          "Next.js",
+          "Microservices",
+          "Distributed Systems"
+        ]
       },
       {
-        "name": "Frontend",
-        "items": ["React.js", "Next.js", "HTML5", "CSS3", "Tailwind CSS"]
+        "name": "Generative & Agentic AI",
+        "items": [
+          "LangChain",
+          "LangGraph",
+          "Model Context Protocol (MCP)",
+          "RAG",
+          "Amazon Bedrock",
+          "Azure OpenAI"
+        ]
       },
       {
-        "name": "AI & LLM",
-        "items": ["LangChain", "OpenAI API", "RAG", "FAISS", "Vector Search", "EmbeddingS", "Prompt Engineering", "LoRA / QLoRA / PEFT", "RLHF / DPO"]
+        "name": "AI Evaluation & Engineering",
+        "items": [
+          "Langfuse",
+          "OpenTelemetry",
+          "LLM-as-a-Judge",
+          "Retrieval Evaluation",
+          "Cursor",
+          "Claude Code"
+        ]
       },
       {
-        "name": "Data & Caching",
-        "items": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Query Optimization"]
+        "name": "Data & Retrieval",
+        "items": [
+          "PostgreSQL",
+          "Redis",
+          "Apache Kafka",
+          "OpenSearch",
+          "Azure AI Search",
+          "FAISS"
+        ]
       },
       {
         "name": "Cloud & DevOps",
-        "items": ["AWS (Lambda, API Gateway, S3, IAM)", "Docker", "Kubernetes", "GitHub Actions", "CI/CD"]
-      },
-      {
-        "name": "Security",
-        "items": ["OAuth 2.0", "JWT", "RBAC", "API Security"]
+        "items": [
+          "AWS",
+          "Microsoft Azure",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD"
+        ]
       }
     ]
   },
   "experience": [
     {
-      "company": "Ally Financial",
-      "role": "Software Engineer",
-      "period": "Jan 2025 — Present",
+      "company": "Mastercard",
+      "role": "Software Engineer — Applied & Generative AI",
+      "period": "Apr 2025 — Present",
       "location": "USA",
-      "summary": "Building the backend for financial workflows: transaction processing, loan servicing, and account data at scale.",
+      "summary": "Bringing generative AI into enterprise software through knowledge assistants, intelligent workflows, and production-focused engineering that balances response quality, reliability, and inference cost.",
       "highlights": [
-        "Architected 12+ backend microservices in FastAPI and PostgreSQL, using query optimization and async request processing to improve API performance across financial workflows.",
-        "Designed secure, reusable REST APIs for high-volume transaction processing with validation, retry mechanisms, and centralized error handling.",
-        "Orchestrated event-driven integrations using message queues to synchronize loan servicing and payment workflows, cutting processing delays during peak periods.",
-        "Implemented Redis caching for frequently accessed account data, reducing database load and improving dashboard responsiveness.",
-        "Automated CI/CD pipelines with GitHub Actions and Docker, cutting deployment time from 40 minutes to under 12."
+        "Built conversational knowledge capabilities that simplified access to enterprise documentation and implementation guidance, saving an estimated 30 operational hours per week.",
+        "Developed stateful agent workflows using LangGraph and MCP, incorporating controlled tool execution, recoverable workflow state, and human approval for sensitive actions.",
+        "Optimized retrieval, context management, and conditional execution, reducing inference cost per completed task by 22% and end-to-end AI response latency by 27%.",
+        "Built a Python-based evaluation harness covering 120+ scenarios, combining golden datasets, LLM-as-a-Judge, deterministic checks, and Langfuse traces to identify regressions before releases.",
+        "Applied spec-driven development with Cursor and Claude Code, maintaining engineering ownership through automated testing, code reviews, and CI/CD validation."
       ]
     },
     {
-      "company": "CELEIX Digital",
-      "role": "Software Engineer",
-      "period": "Jan 2024 — Dec 2024",
-      "location": "Remote",
-      "summary": "Built the backend for WeKare360, orchestrating AI transcription, summarization, and consultation workflows for healthcare.",
+      "company": "Elevance Health",
+      "role": "Full-Stack Software Engineer — Applied AI",
+      "period": "Apr 2024 — Apr 2025",
+      "location": "USA",
+      "summary": "Connected enterprise healthcare software with document intelligence and applied AI, helping simplify administrative workflows while maintaining application-level safeguards for sensitive information.",
       "highlights": [
-        "Engineered backend services in Node.js and Express.js to orchestrate AI-powered transcription, summarization, and consultation workflows.",
-        "Integrated AI summarization pipelines with MongoDB-backed storage, designing flexible schemas for structured and unstructured consultation data.",
-        "Designed REST and GraphQL APIs enabling semantic retrieval over consultation transcripts and AI-generated summaries.",
-        "Built workflows converting AI-extracted action items into reminders and scheduling events.",
-        "Developed permission-based APIs for sharing consultation recordings between patients and care teams, enforcing application-level access controls."
+        "Developed full-stack healthcare features that brought claims inquiries, provider information, and document review into cohesive administrative workflows.",
+        "Automated document classification and information extraction, reducing manual processing time by 40% and saving approximately 20 operational hours per week.",
+        "Built RAG-powered policy retrieval using Azure OpenAI and Azure AI Search, refining document chunking and metadata filtering through annotated retrieval evaluations.",
+        "Integrated AI-assisted summarization with PHI/PII handling, role-based access controls, and audit logging to support HIPAA-aligned healthcare applications."
       ]
     },
     {
-      "company": "Texas A&M University",
-      "role": "Graduate Researcher — LLMs",
-      "period": "Aug 2023 — Aug 2024",
+      "company": "Texas A&M University – Corpus Christi",
+      "role": "Graduate Assistant — Computer Science",
+      "period": "Aug 2023 — Apr 2024",
       "location": "USA",
-      "summary": "Researched LLM reliability, retrieval-augmented generation, and lightweight model adaptation, translating findings into practical trade-off guidance.",
+      "summary": "Explored the practical limitations of large language models, focusing on how prompting, external knowledge, and evaluation influence response reliability.",
       "highlights": [
-        "Investigated reliability challenges across proprietary and open-weight LLMs through zero-shot, few-shot, and instruction-based prompting experiments, identifying prompt sensitivity and unsupported responses.",
-        "Extended the research into Retrieval-Augmented Generation, building a document chunking, embedding, and vector-based semantic retrieval pipeline to ground LLM responses in external source material.",
-        "Explored lightweight adaptation approaches using LoRA, QLoRA, and PEFT, and studied RLHF/DPO to determine when model adaptation was preferable to prompting or retrieval.",
-        "Built Python-based evaluation workflows comparing LLM outputs on relevance, factual consistency, hallucination patterns, latency, and inference cost.",
-        "Extended the work toward multimodal and tool-enabled LLM systems, examining function calling and early agentic workflows, summarized into technical reports."
+        "Investigated prompt sensitivity and factual consistency through structured zero-shot, few-shot, and instruction-based prompting experiments.",
+        "Experimented with document chunking, embeddings, and semantic retrieval to understand the trade-offs between standalone LLMs and retrieval-augmented generation.",
+        "Developed Python-based evaluation workflows to compare response relevance, unsupported answers, latency, and inference cost across model configurations."
       ]
     },
     {
       "company": "HDFC Bank",
-      "role": "Software Engineer",
-      "period": "Jan 2021 — Jul 2023",
+      "role": "Software Development Engineer",
+      "period": "Sep 2019 — Jul 2023",
       "location": "India",
-      "summary": "Modernized retail banking backend systems, from onboarding workflows to legacy microservices migration.",
+      "summary": "Built a foundation in enterprise software engineering through digital banking applications, distributed backend services, and performance-critical lending workflows.",
       "highlights": [
-        "Developed backend modules in Python and PostgreSQL for retail banking applications, enabling onboarding and account servicing at scale.",
-        "Standardized reusable REST APIs across internal banking applications, cutting duplicate development effort by 35%.",
-        "Optimized SQL queries, stored procedures, and indexing, cutting report generation time by 48%.",
-        "Modernized legacy backend services into a microservices architecture, improving release flexibility by 28%."
+        "Developed reusable full-stack components and REST APIs supporting customer onboarding, eligibility verification, and digital lending workflows.",
+        "Reduced p95 API response latency by 25% through database indexing, SQL query optimization, and selective caching of frequently accessed banking data.",
+        "Reduced lending workflow processing failures from 2.4% to 0.9% through Kafka-based asynchronous processing, application-level idempotency, and controlled retries.",
+        "Strengthened application reliability through secure API development, 80+ automated regression scenarios, containerized deployments, and Jenkins CI/CD pipelines."
       ]
     }
   ],
   "projects": [
     {
-      "id": "ai-enterprise-knowledge-assistant",
-      "title": "AI-Powered Enterprise Knowledge Assistant",
-      "subtitle": "RAG-based document Q&A for enterprise knowledge",
-      "description": "A Retrieval-Augmented Generation application enabling semantic search and conversational question answering over enterprise documents, with an end-to-end pipeline from chunking to grounded LLM responses.",
-      "stack": ["Python", "FastAPI", "LangChain", "OpenAI API", "PostgreSQL", "Redis", "React.js", "Docker"],
-      "role": "Solo Developer",
+      "id": "rag-chatbot",
+      "title": "RAG Chatbot",
+      "subtitle": "Conversational access to unstructured documents",
+      "description": "An independently developed retrieval-augmented generation application that turns uploaded documents into conversational knowledge. The system supports five document formats and connects document parsing, text chunking, embeddings, and FAISS-based semantic retrieval with OpenAI-powered response generation. Built with a FastAPI backend and Streamlit interface, the project explores a practical engineering question: how can an LLM answer questions using relevant external information rather than relying solely on its training data?",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Streamlit",
+        "LangChain",
+        "OpenAI",
+        "FAISS"
+      ],
+      "role": "Independent Developer",
       "year": "2024",
-      "link": "",
+      "link": "https://github.com/Kosibh/RAG_chatbot",
       "image": "",
       "highlight": true
     }
@@ -125,37 +165,13 @@
     {
       "institution": "Texas A&M University – Corpus Christi",
       "degree": "Master's in Computer Science",
-      "period": "Aug 2023 — Dec 2024",
       "location": "USA"
     },
     {
       "institution": "National Institute of Technology (NIT), Patna",
       "degree": "Bachelor's in Electronics & Communication Engineering",
-      "period": "Jul 2018 — May 2022",
       "location": "India"
     }
   ],
-  "testimonials": [
-    {
-      "id": "t1",
-      "quote": "Bhargav shipped our transaction pipeline rework and cut deployment times to a third of what they were, without a single rollback.",
-      "name": "Sridhar A",
-      "role": "CEO Of Celeix Digital",
-      "avatarColour": "#8B5CF6"
-    },
-    {
-      "id": "t2",
-      "quote": "He's the person you want owning a backend that can't go down. Calm under pressure, thorough with root cause analysis.",
-      "name": "Ashutosh Kumar",
-      "role": "Senior Engineer",
-      "avatarColour": "#D946EF"
-    },
-    {
-      "id": "t3",
-      "quote": "Turned a vague RAG idea into a working retrieval pipeline in a couple of weeks, and it actually held up in production.",
-      "name": "Vishakan Umapathy",
-      "role": "AI Native Engineer",
-      "avatarColour": "#F97316"
-    }
-  ]
+  "testimonials": []
 }
