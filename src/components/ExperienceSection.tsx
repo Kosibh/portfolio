@@ -22,7 +22,7 @@ export default function ExperienceSection() {
         transition={{ duration: 0.6, delay: 0.05 }}
         className="mb-10 font-kanit text-3xl font-semibold text-white sm:text-4xl md:text-5xl"
       >
-        Where I've worked
+        My Engineering Journey
       </motion.h2>
 
       <motion.div
@@ -51,7 +51,7 @@ export default function ExperienceSection() {
         ))}
       </motion.div>
 
-      <div className="divide-y divide-border border-t border-border">
+     <div id="experience" className="scroll-mt-24 divide-y divide-border border-t border-border">
         {experience.map((role, index) => (
           <motion.div
             key={role.company}
@@ -72,7 +72,7 @@ export default function ExperienceSection() {
               </div>
               <p className="prose-wrap mt-3 max-w-2xl text-muted">{role.summary}</p>
               <ul className="mt-4 space-y-2">
-                {role.highlights.slice(0, 3).map((point) => (
+                {role.highlights.map((point) => (
                   <li key={point} className="flex gap-3 text-sm text-muted/90">
                     <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent-magenta" />
                     <span className="prose-wrap">{point}</span>
