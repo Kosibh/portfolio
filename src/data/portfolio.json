@@ -145,7 +145,7 @@
       "id": "rag-chatbot",
       "title": "RAG Chatbot",
       "subtitle": "Conversational access to unstructured documents",
-      "description": "An independently developed retrieval-augmented generation application that turns uploaded documents into conversational knowledge. The system supports five document formats and connects document parsing, text chunking, embeddings, and FAISS-based semantic retrieval with OpenAI-powered response generation. Built with a FastAPI backend and Streamlit interface, the project explores a practical engineering question: how can an LLM answer questions using relevant external information rather than relying solely on its training data?",
+      "description": "An end-to-end RAG application that enables conversational question answering across five document formats. Built with FastAPI and Streamlit, it combines document parsing, text chunking, embeddings, and FAISS-based semantic retrieval with OpenAI-powered response generation.",
       "stack": [
         "Python",
         "FastAPI",
