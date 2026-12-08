@@ -56,7 +56,7 @@ export default function ProjectCard({ project, index, total }: ProjectCardProps)
               rel="noreferrer"
               className="mt-6 inline-flex items-center gap-2 rounded-full bg-accent-gradient px-5 py-2.5 text-sm font-semibold text-black transition-transform hover:scale-105"
             >
-              Live project
+              {project.link.includes("github.com") ? "View source code" : "Live project"}
               <ArrowUpRight size={16} />
             </a>
           ) : null}
