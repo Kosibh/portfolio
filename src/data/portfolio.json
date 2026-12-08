@@ -165,11 +165,13 @@
     {
       "institution": "Texas A&M University – Corpus Christi",
       "degree": "Master's in Computer Science",
+      "period": "",
       "location": "USA"
     },
     {
       "institution": "National Institute of Technology (NIT), Patna",
       "degree": "Bachelor's in Electronics & Communication Engineering",
+      "period": "",
       "location": "India"
     }
   ],
