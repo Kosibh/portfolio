@@ -1,23 +1,35 @@
 import { motion } from "framer-motion";
 
-// TODO: move these rows into src/data/portfolio.json once a `services[]`
-// field is added to the schema. Hardcoded here for now per current scope.
 const SERVICES = [
   {
-    name: "Backend",
-    description: "Designing APIs, services, and data layers that stay fast and correct as traffic grows.",
+    name: "Full-Stack Engineering",
+    description:
+      "Building responsive interfaces, reliable APIs, and distributed services that work together as a cohesive product.",
   },
   {
-    name: "AI / LLM",
-    description: "Wiring retrieval-augmented generation and LLM workflows into real products, grounded and observable.",
+    name: "Generative & Agentic AI",
+    description:
+      "Integrating language models into real applications, with stateful agents, controlled tool execution, and human oversight where it matters.",
   },
   {
-    name: "Frontend",
-    description: "Building the interfaces that sit on top of the backend, when the product needs one voice end to end.",
+    name: "RAG & Knowledge Systems",
+    description:
+      "Making complex information accessible through document intelligence, semantic retrieval, and context-aware generation.",
   },
   {
-    name: "Cloud",
-    description: "Shipping and running services on AWS with CI/CD, containers, and infrastructure that doesn't page you at 3am.",
+    name: "AI Evaluation & LLMOps",
+    description:
+      "Measuring what makes AI reliable — retrieval quality, groundedness, agent behavior, latency, and inference cost.",
+  },
+  {
+    name: "Cloud-Native Engineering",
+    description:
+      "Building and shipping maintainable services across AWS and Azure, with infrastructure automation, containers, and reliable delivery pipelines.",
+  },
+  {
+    name: "AI-Assisted Development",
+    description:
+      "Using coding agents and spec-driven development to move faster without compromising code quality, testing, or engineering ownership.",
   },
 ];
 
@@ -33,6 +45,7 @@ export default function ServicesSection() {
       >
         What I do
       </motion.p>
+
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -40,7 +53,7 @@ export default function ServicesSection() {
         transition={{ duration: 0.6, delay: 0.05 }}
         className="mb-14 font-kanit text-3xl font-semibold text-white sm:text-4xl md:text-5xl"
       >
-        Four areas, one stack
+        From software foundations to intelligent systems
       </motion.h2>
 
       <div className="divide-y divide-border border-t border-border">
@@ -53,9 +66,15 @@ export default function ServicesSection() {
             transition={{ duration: 0.6, delay: index * 0.05 }}
             className="grid grid-cols-1 gap-3 py-8 md:grid-cols-[64px_200px_1fr] md:items-center md:gap-8"
           >
-            <span className="font-mono text-sm text-muted">{String(index + 1).padStart(2, "0")}</span>
-            <h3 className="text-xl font-semibold text-white">{service.name}</h3>
-            <p className="prose-wrap max-w-xl text-muted">{service.description}</p>
+            <span className="font-mono text-sm text-muted">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <h3 className="text-xl font-semibold text-white">
+              {service.name}
+            </h3>
+            <p className="prose-wrap max-w-xl text-muted">
+              {service.description}
+            </p>
           </motion.div>
         ))}
       </div>
